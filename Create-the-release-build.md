@@ -58,10 +58,68 @@ It then generates the keystore as a file called `myappname-app-upload-key.keysto
 
 ***
 
-# Create the release build.
+# Setup Gradle variables
+1. Place `my-upload-key.keystore` file under the `android/app` folder.
+2. Open home directory.
+3.. Open `.gradle` folder.
+4. Open `gradle.properties` file. If this file is not there, create a new file with this name.
+5. Add following to `gradle.properties` file:
 
-- Make sure that `my-upload-key.keystore` file is kept under the `android/app` directory
-- Make sure that `gradle.properties` file is kept under the `.gradle` directory. In Windows, `.gradle` directory is under `C:\Users\<username>`.
+```
+MYAPP_UPLOAD_STORE_FILE=myappname-app-upload-key.keystore
+MYAPP_UPLOAD_KEY_ALIAS=my-key-alias
+MYAPP_UPLOAD_STORE_PASSWORD=*****
+MYAPP_UPLOAD_KEY_PASSWORD=*****
+```
+* Please replace `MYAPP` with App repository name in Capital letters separated by underscore. Ex. `PRICE_COMPARATOR`
+* Please replace `myappname` with app repository name. Ex. `price-comparator-app-upload-key.keystore`
+* Please replace `*****` with a proper password.
+
+Sample Content of `gradle.properties`
+```
+# Price Comparator App  PRICE_COMPARATOR price-comparator
+PRICE_COMPARATOR_UPLOAD_STORE_FILE=price-comparator-app-upload-key.keystore
+PRICE_COMPARATOR_UPLOAD_KEY_ALIAS=price-comparator-app-upload-key-alias
+PRICE_COMPARATOR_UPLOAD_STORE_PASSWORD=******
+PRICE_COMPARATOR_UPLOAD_KEY_PASSWORD=******
+```
+
+## Add signing config to Gradle config
+1. Open `android/app/build.gradle` file.
+2. Add/update signing config as below
+
+```
+...
+android {
+    ...
+    defaultConfig { ... }
+    signingConfigs {
+        release {
+            if (project.hasProperty('MYAPP_UPLOAD_STORE_FILE')) {
+                storeFile file(MYAPP_UPLOAD_STORE_FILE)
+                storePassword MYAPP_UPLOAD_STORE_PASSWORD
+                keyAlias MYAPP_UPLOAD_KEY_ALIAS
+                keyPassword MYAPP_UPLOAD_KEY_PASSWORD
+            }
+        }
+    }
+    buildTypes {
+        release {
+            ...
+            signingConfig signingConfigs.release
+        }
+    }
+}
+...
+```
+
+* Please replace `MYAPP` with App repository name in Capital letters separated by underscore. Ex. `PRICE_COMPARATOR`
+
+***
+
+
+
+# Create the release build.
 - Increment `version` in `package.json`.
 - Increment `versionMajor` or `versionMinor` or `versionPatch` in `android/app/build.gradle`
 - Create the apk build.

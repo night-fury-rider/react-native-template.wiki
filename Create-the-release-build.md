@@ -22,7 +22,7 @@ cd /your/jdk/path
 ```
 4. Run following command (Please replace `myappname` by repository name) to create upload key:
 ```
-sudo keytool -genkey -v -keystore myappname-app-upload-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
+sudo keytool -genkey -v -keystore ~/Downloads/myappname-app-upload-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
 ```
 
 After running this command, please provide following details:
@@ -30,7 +30,7 @@ After running this command, please provide following details:
 2. password for the key.
 3. Distinguished Name fields for your key.
 
-It then generates the keystore as a file called `myappname-app-upload-key.keystore`.
+It then generates the keystore as a file called `myappname-app-upload-key.keystore` under `Downloads` folder.
 
 
 ## on Windows 

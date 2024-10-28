@@ -30,8 +30,7 @@ After running this command, please provide following details:
 2. password for the key.
 3. Distinguished Name fields for your key.
 
-It then generates the keystore as a file called `myappname-app-upload-key.keystore` under `Downloads` folder.
-
+It will generates the keystore file named `myappname-app-upload-key.keystore` under `Downloads` folder.
 
 ## on Windows 
 1. Open CMD as administrator

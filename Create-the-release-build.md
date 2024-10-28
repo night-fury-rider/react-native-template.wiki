@@ -117,10 +117,12 @@ android {
 ***
 
 
+# Increment App Version
+- Increment `version` in `package.json`.
+- Update `versionCode` and `versionName` in  `android/app/build.gradle`. Use dynamic variables like `versionMajor`, `versionMinor` and `versionPatch` to update `versionCode` and `versionName`.
+
 
 # Create the release build.
-- Increment `version` in `package.json`.
-- Increment `versionMajor` or `versionMinor` or `versionPatch` in `android/app/build.gradle`
 - Create the apk build.
 
 ```

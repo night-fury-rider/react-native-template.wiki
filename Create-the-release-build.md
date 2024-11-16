@@ -58,7 +58,7 @@ It will generates the keystore file named `myappname-app-upload-key.keystore`.
 ***
 
 # Setup Gradle variables
-1. Place `my-upload-key.keystore` file under the `android/app` folder.
+1. Place `myappname-app-upload-key.keystore` file under the `android/app` folder.
 2. Open home directory.
 3. Open `.gradle` folder.
 4. Open `gradle.properties` file. If this file is not there, create a new file with this name.

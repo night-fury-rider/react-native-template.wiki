@@ -146,4 +146,4 @@ adb -s <device_name> install android/app/build/outputs/apk/release/app-release.a
 yarn run android-build
 ```
 - Create a [release on Github](https://github.com/night-fury-rider/react-native-template/releases). Use [Github filter](https://github.com/night-fury-rider/react-native-template/compare/v0.0.1...main) for extracting data for release notes.
-Upload `.apk` and `.aab` files as part of this release.
+Upload `.apk` file as part of this release.

@@ -137,7 +137,7 @@ adb -s <device_name> install android/app/build/outputs/apk/release/app-release.a
 ```
 
 - Complete the sanity testing and capture the screenshots.
-- Update the screenshots in this README.
+- Update the screenshots in the README.
 - Capture the home screen screenshot on emulator with Nexus_7_API_33.
 - Capture the home screen screenshot on emulator with Nexus_10_API_33.
 - Create the release build (aab build).
@@ -146,4 +146,4 @@ adb -s <device_name> install android/app/build/outputs/apk/release/app-release.a
 yarn run android-build
 ```
 - Create a [release on Github](https://github.com/night-fury-rider/react-native-template/releases). Use [Github filter](https://github.com/night-fury-rider/react-native-template/compare/v0.0.1...main) for extracting data for release notes.
-Upload `.apk` file as part of this release.
+Upload `.apk` file as part of the release.

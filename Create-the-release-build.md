@@ -120,6 +120,11 @@ android {
 # Increment App Version
 - Increment `version` in `package.json`.
 - Update `versionCode` and `versionName` in  `android/app/build.gradle`. Use dynamic variables like `versionMajor`, `versionMinor` and `versionPatch` to update `versionCode` and `versionName`.
+- Update `package-lock.json` using command below
+
+```
+npm i
+```
 
 
 # Create the release build.

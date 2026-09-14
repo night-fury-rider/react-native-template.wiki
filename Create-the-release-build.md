@@ -131,7 +131,7 @@ npm i
 - Create the apk build.
 
 ```
-npm run android-build-apk
+npm run android:apk
 ```
 
 - Uninstall the app from device (from work profile as well if available). Connect the device using USB.
@@ -148,7 +148,7 @@ adb -s <device_name> install android/app/build/outputs/apk/release/app-release.a
 - Create the release build (aab build).
 
 ```
-npm run android-build
+npm run android:apk
 ```
 - Create a [release on Github](https://github.com/night-fury-rider/react-native-template/releases). Use [Github filter](https://github.com/night-fury-rider/react-native-template/compare/v0.0.1...main) for extracting data for release notes.
 Upload `.apk` file as part of the release.

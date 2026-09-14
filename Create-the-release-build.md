@@ -148,7 +148,7 @@ adb -s <device_name> install android/app/build/outputs/apk/release/app-release.a
 - Create the release build (aab build).
 
 ```
-npm run android:apk
+npm run android:aab
 ```
 - Create a [release on Github](https://github.com/night-fury-rider/react-native-template/releases). Use [Github filter](https://github.com/night-fury-rider/react-native-template/compare/v0.0.1...main) for extracting data for release notes.
 Upload `.apk` file as part of the release.

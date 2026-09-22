@@ -11,3 +11,7 @@
 - Keep around 10% area as margin from boundary.
 - Press `Align` option from top header. Select `Middle` and `Center`. It will make sure our logo is at exact center.
 - Press `Download` button to download the logo.
+
+
+## Logo Preferences:
+- Background Color: #1b76e2

@@ -19,7 +19,7 @@
 | -------------------------|------------|
 | Rare Contacts            | #1B76E2    |
 | Price Comparator         | #009688    | 
-|  Numerologist.           | #673AB7    | 
+|  Numerologist            | #673AB7    | 
 |  Medicine Inventory      | #00A878    | 
 |  Inventory               | #F57C00    | 
 |  Discount Calculator     | #2E9D50    | 

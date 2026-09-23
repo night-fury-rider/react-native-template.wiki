@@ -17,12 +17,12 @@
 - Background Color: #1b76e2
 
 
-Contacts             #1B76E2  █
-Price Compare        #009688  █
-Numerology           #673AB7  █
-Medicine             #00A878  █
-Inventory            #F57C00  █
-Discount Calculator  #2E9D50  █
-Price Negotiator     #D99A00  █
-Spare Charger        #4055B5  █
-Percentage           #E05252  █
+* Contacts             #1B76E2  
+* Price Compare        #009688  
+* Numerology           #673AB7  
+* Medicine             #00A878  
+* Inventory            #F57C00  
+* Discount Calculator  #2E9D50  
+* Price Negotiator     #D99A00  
+* Spare Charger        #4055B5  
+* Percentage           #E05252  

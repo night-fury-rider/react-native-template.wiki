@@ -15,10 +15,10 @@
 
 ## Logo Preferences:
 
-| App Name                | Color Code |
-| ------------------------|------------|
-| Rare Contacts           | #1B76E2    |
-| Price Comparator        | #009688    | 
+| App Name                | Color Code | Color |
+| ------------------------|------------|-------|
+| Rare Contacts           | #1B76E2    | 
+| Best Price.             | #5A9AE4    | 
 | Numerologist            | #673AB7    | 
 | Medicine Inventory      | #00A878    | 
 | Inventory               | #F57C00    | 

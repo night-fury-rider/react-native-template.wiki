@@ -13,7 +13,7 @@
 - Press `Download` button to download the logo.
 
 
-## Logo Preferences:
+## Logo Preferences
 
 | App Name                | Color Code | Color |
 | ------------------------|------------|-------|

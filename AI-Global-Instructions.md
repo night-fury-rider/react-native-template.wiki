@@ -16,3 +16,14 @@
 * Keep the message to 1 line, or 2 lines maximum if extra context is truly needed.
 * Start with a capital letter. Do not end with a period.
 * Be specific and meaningful — describe the actual change, not vague phrases like "Updated code" or "Fixed stuff."
+
+
+## Git Release Notes Format
+- **Tag**: use a semantic version, e.g. `v1.0.2`, `v2.1.0`.
+- Structure into exactly **4 sections**, in this order: **Breaking**, **Added**, **Changed**, **Fixed**.
+  - **Breaking** — changes that can break the existing app (e.g. RN version upgrade, Java → Kotlin).
+  - **Added** — new features or functionality (e.g. new screen, new confirmation popup).
+  - **Changed** — existing behavior or values that changed (e.g. timeout reduced to 30s, updated message text).
+  - **Fixed** — resolved bugs or issues (e.g. filter not working with special chars, incorrect currency name).
+- Each entry: short, one line, no fluff. No trailing periods. No nested bullets.
+- Always show all 4 sections, even if empty. For an empty section, write **NA** under it.

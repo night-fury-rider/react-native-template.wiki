@@ -6,7 +6,7 @@
 * Do not use console.log or console.error anywhere in the codebase.
 * Use LoggerService instead for all logging.
 * Do not hardcode strings that are shown to the user directly in the code.
-* Keep all user-facing strings in strings.constants.js and reference them from there.
+* Keep all user-facing strings in strings.constants.ts and reference them from there.
 
 
 # Git Commit Messages

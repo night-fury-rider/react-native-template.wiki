@@ -27,4 +27,4 @@
   - **Changed** — existing behavior or values that changed (e.g. timeout reduced to 30s, updated message text).
   - **Fixed** — resolved bugs or issues (e.g. filter not working with special chars, incorrect currency name).
 - Each entry: short, one line, no fluff. No trailing periods. No nested bullets.
-- Always show all 4 sections, even if empty. For an empty section, write **NA** under it.
+- For an empty section, don't include it in release notes.

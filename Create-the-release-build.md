@@ -22,7 +22,7 @@ cd /your/jdk/path
 ```
 4. Run following command (Please replace `myappname` by repository name) to create upload key:
 ```
-sudo keytool -genkey -v -keystore ~/Downloads/myappname-app-upload-key.keystore -alias myappname-app-upload-key-alias -keyalg RSA -keysize 2048 -validity 10000
+sudo keytool -genkey -v -keystore ~/Downloads/<app-name-separated-by-hyphen>-app-upload-key.keystore -alias <app-name-separated-by-hyphen>-app-upload-key-alias -keyalg RSA -keysize 2048 -validity 10000
 ```
 
 After running this command, please provide following details:
@@ -30,35 +30,13 @@ After running this command, please provide following details:
 2. password for the key.
 3. Distinguished Name fields for your key.
 
-It will generates the keystore file named `myappname-app-upload-key.keystore` under `Downloads` folder.
-
-## on Windows 
-1. Open CMD as administrator
-2. Know Java Home using command below
-```
-echo %JAVA_HOME%
-```
-3. Navigate to that folder by using the command  below
-```
-cd /your/jdk/path
-```
-4. Run following command (Please replace `myappname` by repository name) :
-```
-keytool -genkeypair -v -storetype PKCS12 -keystore myappname-app-upload-key.keystore -alias myappname-app-upload-key-alias -keyalg RSA -keysize 2048 -validity 10000
-```
-
-After running this command, please provide following details:
-1. password for the keystore.
-2. password for the key.
-3. Distinguished Name fields for your key.
-
-It will generates the keystore file named `myappname-app-upload-key.keystore`.
+It will generates the keystore file named `<app-name-separated-by-hyphen>-app-upload-key.keystore` under `Downloads` folder.
 
 
 ***
 
 # Setup Gradle variables
-1. Place `myappname-app-upload-key.keystore` file under the `android/app` folder.
+1. Place `<app-name-separated-by-hyphen>-app-upload-key.keystore` file under the `android/app` folder.
 2. Open home directory.
 3. Open `.gradle` folder.
 4. Open `gradle.properties` file. If this file is not there, create a new file with this name.

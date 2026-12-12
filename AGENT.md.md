@@ -8,6 +8,7 @@
 * Do not hardcode strings that are shown to the user directly in the code.
 * Keep all user-facing strings in strings.constants.ts and reference them from there.
 * Prefer arrow functions over function declarations/expressions unless explicitly asked, or when arrow functions can't work
+* Never use wildcard version ranges (* or x) in package.json dependencies; always specify explicit semantic versions (or ^/~ ranges when intended, never bare wildcards).
 
 
 # Git Commit Messages

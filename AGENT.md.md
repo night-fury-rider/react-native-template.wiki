@@ -19,7 +19,7 @@
 * Be specific and meaningful — describe the actual change, not vague phrases like "Updated code" or "Fixed stuff."
 
 
-## Git Release Notes Format
+# Git Release Notes Format
 - **Tag**: use a semantic version, e.g. `v1.0.2`, `v2.1.0`.
 - Structure into exactly **4 sections**, in this order: **Breaking**, **Added**, **Changed**, **Fixed**.
   - **Breaking** — changes that can break the existing app (e.g. RN version upgrade, Java → Kotlin).
@@ -28,3 +28,23 @@
   - **Fixed** — resolved bugs or issues (e.g. filter not working with special chars, incorrect currency name).
 - Each entry: short, one line, no fluff. No trailing periods. No nested bullets.
 - For an empty section, don't include it in release notes.
+
+
+# Adding/Updating an implementation 
+
+## Before Implementing anything
+
+- Read the complete PRD if available.
+- Identify dependencies between features.
+- Propose an implementation plan, one step at a time, leaving the app runnable after each step.
+- Identify ambiguities or contradictions before making assumptions.
+- Verify package versions and compatibility, and confirm with the owner before adding any library.
+- Do not introduce features outside the approved scope.
+
+## During implementation
+
+- Preserve all agreed behaviour.
+- Do not silently change the data model or business rules.
+- Do not introduce Expo or React Native Paper.
+- Do not introduce cloud services or backend dependencies.
+- After each change, give a commit message using the instruction in section "Git Commit Messages" of this file.

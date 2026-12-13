@@ -1,4 +1,4 @@
-## Steps to create a Logo
+## Steps to create a Logo using Adobe Express
 
 - Visit [Adobe Express](https://new.express.adobe.com/)
 - Click `Logo` option to open the templates.
@@ -12,6 +12,23 @@
 - Keep around 10% area as margin from boundary.
 - Press `Align` option from top header. Select `Middle` and `Center`. It will make sure our logo is at exact center.
 - Press `Download` button to download the logo.
+
+## Prompt to create a Logo using AI
+
+Design a minimalist mobile app icon inside a full-bleed square canvas with a circular emblem composition centered cleanly inside.
+- Primary color: [COLOR_CODE].
+- App description: [APP_DESCRIPTION].
+
+Translate the app description into a clean visual symbol before rendering.
+
+Strict layout and visual rules:
+- Use at most 1 or 2 simple geometric or symbolic components total to represent the app description.
+- Zero text: no letters, no words, no numbers, no sentences, no monograms, and no watermarks.
+- Keep all icon components well-inward from the outer circular and square edges with generous empty margin (at least 25% padding around the central mark) so nothing touches or comes close to any edge.
+- Design for high legibility at small mobile home-screen sizes: bold, uncluttered shapes with wide spacing between components, no fine strokes, no micro-details, and no busy textures.
+- Use a clean, solid or subtle flat background with strong contrast so the primary mark stands out immediately.
+- Produce a single clean, centered icon design with no mockups, device frames, shadows-on-desk, color swatches, or extra graphics.
+
 
 ## Logo Preferences
 

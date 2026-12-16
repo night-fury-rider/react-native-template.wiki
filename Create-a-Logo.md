@@ -36,11 +36,11 @@ Strict layout and visual rules:
 | ------------------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Best Price          | <img width="20" height="20" src="https://github.com/user-attachments/assets/2e057be9-2f5d-4385-ae81-e7f331228e87" /> | #5A9AE4    |
 | Discount Calculator | <img width="20" height="20" src="https://github.com/user-attachments/assets/7442af09-4c2a-4656-88c7-8c1e3cc11d48" /> | #2E9D50    |
-| Numerologist        | <img width="20" height="20" src="https://github.com/user-attachments/assets/8b23336e-ec66-43ac-92d1-6cbd33726f82" /> | #673AB7    |
-| Inventory           | <img width="20" height="20" src="https://github.com/user-attachments/assets/52d39b91-fa04-4d66-9429-ed47c186d569" /> | #F57C00    |
-| Inventory - Medicine  | <img width="20" height="20" src="https://github.com/user-attachments/assets/09276f89-9b4a-45be-8b7c-2ebe1d321d92" /> | #00A878    |
-| Percentage          | <img width="20" height="20" src="https://github.com/user-attachments/assets/a005c381-6f3f-4356-b655-a9d704a61247" /> | #E05252    |
-| Price Negotiator    | <img width="20" height="20" src="https://github.com/user-attachments/assets/14401117-23a9-4268-8f50-96522901b863" /> | #D99A00    |
-| Rare Contacts       | <img width="20" height="20" src="https://github.com/user-attachments/assets/831d051f-8245-4f5a-b7c7-4e5b9c349208" /> | #1B76E2    |
-| Spare Charger       | <img width="20" height="20" src="https://github.com/user-attachments/assets/12e47b56-6ecb-4973-a97b-5d3ba5900a91" /> | #4055B5    |
-| Star Vault          | <img width="20" height="20" src="https://github.com/user-attachments/assets/8f2b87fe-acf3-4ed9-9968-2c41a1e8141b" /> | #C4DBFC    |
+| Numerologist        | <img width="20"   src="https://github.com/user-attachments/assets/8b23336e-ec66-43ac-92d1-6cbd33726f82" /> | #673AB7    |
+| Inventory           | <img width="20"   src="https://github.com/user-attachments/assets/52d39b91-fa04-4d66-9429-ed47c186d569" /> | #F57C00    |
+| Inventory - Medicine  | <img width="20"  src="https://github.com/user-attachments/assets/09276f89-9b4a-45be-8b7c-2ebe1d321d92" /> | #00A878    |
+| Percentage          | <img width="20"   src="https://github.com/user-attachments/assets/a005c381-6f3f-4356-b655-a9d704a61247" /> | #E05252    |
+| Price Negotiator    | <img width="20"  src="https://github.com/user-attachments/assets/14401117-23a9-4268-8f50-96522901b863" /> | #D99A00    |
+| Rare Contacts       | <img width="20" src="https://github.com/user-attachments/assets/831d051f-8245-4f5a-b7c7-4e5b9c349208" /> | #1B76E2    |
+| Spare Charger       | <img width="20"   src="https://github.com/user-attachments/assets/12e47b56-6ecb-4973-a97b-5d3ba5900a91" /> | #4055B5    |
+| Star Vault          | <img width="20"   src="https://github.com/user-attachments/assets/8f2b87fe-acf3-4ed9-9968-2c41a1e8141b" /> | #C4DBFC    |

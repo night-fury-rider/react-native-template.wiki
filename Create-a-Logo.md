@@ -38,7 +38,7 @@ My current app logo colors are: #5A9AE4, #DF7102, #2E9D50, #673AB7, #E05252, #D9
 | App Name            | Color Preview                                                                                                        | Color Code | Color Name |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------- | ---------- | ----------- |
 | Best Price          | <img width="20" height="20" src="https://github.com/user-attachments/assets/2e057be9-2f5d-4385-ae81-e7f331228e87" /> | #5A9AE4    | Cornflower Blue |
-| Due Nest          | <img width="20"   src="https://github.com/user-attachments/assets/845755e4-5a16-48a0-abe3-e0bbf90f432d" /> | #DF7102    | Amber Orange |
+| Due Nest          | <img width="20"   src="https://github.com/user-attachments/assets/26e6850d-ca0a-4d4a-8e13-bb33398a56b0" /> | #DF7102    | Amber Orange |
 | Discount Calculator | <img width="20" height="20" src="https://github.com/user-attachments/assets/7442af09-4c2a-4656-88c7-8c1e3cc11d48" /> | #2E9D50    | Forest Green |
 | Numerologist        | <img width="20"   src="https://github.com/user-attachments/assets/8b23336e-ec66-43ac-92d1-6cbd33726f82" /> | #673AB7    | Deep Purple |
 | Percentage          | <img width="20"   src="https://github.com/user-attachments/assets/a005c381-6f3f-4356-b655-a9d704a61247" /> | #E05252    | Coral Red |
@@ -46,3 +46,4 @@ My current app logo colors are: #5A9AE4, #DF7102, #2E9D50, #673AB7, #E05252, #D9
 | Rare Contacts       | <img width="20" src="https://github.com/user-attachments/assets/831d051f-8245-4f5a-b7c7-4e5b9c349208" /> | #1B76E2    | Bright Royal Blue |
 | Spare Charger       | <img width="20"   src="https://github.com/user-attachments/assets/12e47b56-6ecb-4973-a97b-5d3ba5900a91" /> | #4055B5    | Royal Indigo |
 | Star Vault          | <img width="20"   src="https://github.com/user-attachments/assets/8f2b87fe-acf3-4ed9-9968-2c41a1e8141b" /> | #C4DBFC    | Light Periwinkle Blue |
+ 

@@ -33,12 +33,12 @@ Strict layout and visual rules:
 ## Logo Preferences
 
 
-My current app logo colors are: #5A9AE4, #E6A23C, #2E9D50, #673AB7, #E05252, #D99A00, #1B76E2, #4055B5, #C4DBFC
+My current app logo colors are: #5A9AE4, #DF7102, #2E9D50, #673AB7, #E05252, #D99A00, #1B76E2, #4055B5, #C4DBFC
 
 | App Name            | Color Preview                                                                                                        | Color Code | Color Name |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------- | ---------- | ----------- |
 | Best Price          | <img width="20" height="20" src="https://github.com/user-attachments/assets/2e057be9-2f5d-4385-ae81-e7f331228e87" /> | #5A9AE4    | Cornflower Blue |
-| Due Nest          | <img width="20"   src="https://github.com/user-attachments/assets/845755e4-5a16-48a0-abe3-e0bbf90f432d" /> | #E6A23C    | Warm Amber |
+| Due Nest          | <img width="20"   src="https://github.com/user-attachments/assets/845755e4-5a16-48a0-abe3-e0bbf90f432d" /> | #DF7102    | Amber Orange |
 | Discount Calculator | <img width="20" height="20" src="https://github.com/user-attachments/assets/7442af09-4c2a-4656-88c7-8c1e3cc11d48" /> | #2E9D50    | Forest Green |
 | Numerologist        | <img width="20"   src="https://github.com/user-attachments/assets/8b23336e-ec66-43ac-92d1-6cbd33726f82" /> | #673AB7    | Deep Purple |
 | Percentage          | <img width="20"   src="https://github.com/user-attachments/assets/a005c381-6f3f-4356-b655-a9d704a61247" /> | #E05252    | Coral Red |

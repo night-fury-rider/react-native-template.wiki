@@ -8,7 +8,9 @@
 * Do not hardcode strings that are shown to the user directly in the code.
 * Keep all user-facing strings in strings.constants.ts and reference them from there.
 * Prefer arrow functions over function declarations/expressions unless explicitly asked, or when arrow functions can't work
-* Never use wildcard version ranges (* or x) in package.json dependencies; always specify explicit semantic versions (or ^/~ ranges when intended, never bare wildcards).
+* Pin exact versions in package.json (--save-exact). No wildcard ranges.
+* TypeScript strict mode. No any.
+* No Expo and no UI component library.
 
 
 # Git Commit Messages
@@ -39,8 +41,9 @@
 - Identify dependencies between features.
 - Propose an implementation plan, one step at a time, leaving the app runnable after each step.
 - Identify ambiguities or contradictions before making assumptions.
-- Verify package versions and compatibility, and confirm with the owner before adding any library.
+- Check each library's current docs and compatibility before installing. Confirm with the owner before adding any library.
 - Do not introduce features outside the approved scope.
+- If something is unclear, ask.
 
 ## During implementation
 

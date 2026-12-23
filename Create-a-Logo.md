@@ -32,6 +32,9 @@ Strict layout and visual rules:
 
 ## Logo Preferences
 
+
+My current app logo colors are: #5A9AE4, #E6A23C, #2E9D50, #673AB7, #E05252, #D99A00, #1B76E2, #4055B5, #C4DBFC
+
 | App Name            | Color Preview                                                                                                        | Color Code | Color Name |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------- | ---------- | ----------- |
 | Best Price          | <img width="20" height="20" src="https://github.com/user-attachments/assets/2e057be9-2f5d-4385-ae81-e7f331228e87" /> | #5A9AE4    | Cornflower Blue |
